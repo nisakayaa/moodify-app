@@ -1,0 +1,15 @@
+### Ana sayfa testi
+GET http://localhost:3000
+
+### AI öneri testi
+POST http://localhost:3000/oneri-al
+Content-Type: application/json
+
+{
+  "cevaplar": {
+    "tur": "muzik",
+    "mood": "sakin",
+    "aktivite": "yuruyus",
+    "dil": "turkce"
+  }
+}
