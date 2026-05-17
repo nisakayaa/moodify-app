@@ -1,113 +1,55 @@
----
+# Moodify
 
-## 🎨 Tasarım Sistemi
+Ruh haline göre AI destekli müzik ve podcast önerileri sunan mobil uygulama.
 
-Moodify, **vintage warm palette** ile tasarlandı:
+## Hakkında
 
-| Renk | Hex | Kullanım |
-|------|-----|----------|
-| Background | `#2a2620` | Dark warm brown |
-| Primary text | `#f5e6c8` | Cream |
-| Accent | `#c9a961` | Gold |
-| Secondary text | `#a89882` | Muted beige |
-| Card | `#3d3832` | Card background |
-| Error | `#c95a5a` | Soft red |
+Moodify, kullanıcının ruh halini, yaptığı aktiviteyi ve dil tercihlerini Gemini AI ile analiz ederek kişiselleştirilmiş müzik ve podcast önerileri sunar.
 
----
+Proje aktif olarak geliştirilmektedir.
 
-## 🚀 Kurulum
+## Özellikler
 
-### Gereksinimler
+Tamamlanan:
 
-- Node.js (v18+)
-- Expo Go uygulaması (telefon)
-- Supabase hesabı (ücretsiz)
-- Google Gemini API anahtarı (ücretsiz)
+- 4 seçmeli soru ile ruh hali analizi
+- 4 açık uçlu detay sorusu
+- Google Gemini AI ile öneriler
+- Email/şifre ile kayıt ve giriş
+- Kullanıcı adı ve avatar (emoji veya fotoğraf)
+- Profil fotoğrafı yükleme
 
-### 1. Repoyu Klonla
+Geliştirilmekte:
 
-```bash
-git clone https://github.com/nisakayaa/moodify-app.git
-cd moodify-app
-```
+- Öneri geçmişi
+- İstatistikler
+- Spotify entegrasyonu
+- Google Play yayını
 
-### 2. Backend Kurulumu
+## Teknolojiler
 
-```bash
-cd backend
-npm install
+Mobile: React Native, Expo, TypeScript
+Backend: Node.js, Express, Google Gemini API
+Database: Supabase (PostgreSQL, Auth, Storage)
 
-# .env.example'ı .env olarak kopyala ve doldur
-cp .env.example .env
-# .env içine kendi GEMINI_API_KEY'ini ekle
+## Kurulum
 
-node server.js
-```
+Backend:
 
-### 3. Mobile Kurulumu
+    cd backend
+    npm install
+    node server.js
 
-```bash
-cd mobile
-npm install
+Mobile:
 
-# .env.example'ı .env olarak kopyala
-cp .env.example .env
-# .env içine kendi Supabase URL ve key'ini ekle
+    cd mobile
+    npm install
+    npx expo start
 
-npx expo start
-```
+Her iki klasorde .env.example dosyasini .env olarak kopyalayip kendi API anahtarlarinizi eklemeniz gerekir.
 
-### 4. Supabase Kurulumu
+## Gelistirici
 
-`SQL Editor` üzerinden gerekli tabloları, RLS policy'leri ve trigger'ları oluştur. Şema dosyası yakında eklenecek.
-
----
-
-## 🔐 Güvenlik
-
-- API anahtarları `.env` dosyasında saklanır (Git'e dahil edilmez)
-- Supabase Row Level Security tüm tablolarda aktif
-- Her kullanıcı sadece kendi verisine erişebilir
-- Storage policy'leri ile foto yükleme korunmuştur
-- Database trigger'ları otomatik profil yaratımı sağlar
-
----
-
-## 📸 Ekran Görüntüleri
-
-> Yakında eklenecek
-
----
-
-## 🗺️ Yol Haritası
-
-- [x] AI tabanlı öneri sistemi
-- [x] Kullanıcı kayıt/giriş sistemi
-- [x] Profil yönetimi (avatar + kullanıcı adı)
-- [x] Profil fotoğrafı yükleme
-- [ ] Öneri geçmişi
-- [ ] İstatistikler
-- [ ] Spotify entegrasyonu
-- [ ] Takvim görünümü
-- [ ] Google Play yayını
-- [ ] App Store yayını
-
----
-
-## 👤 Geliştirici
-
-**Nisa Kaya**  
-Bilgisayar Mühendisliği Öğrencisi  
-Konya, Türkiye 🇹🇷
-
-- GitHub: [@nisakayaa](https://github.com/nisakayaa)
-
----
-
-## 📝 Lisans
-
-Bu proje şu an geliştirme aşamasındadır. Detaylı lisans bilgisi yakında eklenecektir.
-
----
-
-> 💛 _Moodify, kullanıcılara "kendini iyi hisset" duygusunu paylaşmak için yapıldı._
+Nisa Kaya
+Bilgisayar Muhendisligi Ogrencisi
+GitHub: @nisakayaa
